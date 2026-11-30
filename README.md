@@ -3,10 +3,19 @@ My personal repository
 # Junior Business Analyst
 
 ## Professional Profile
-I am a Data Analytics student at Mate Academy. I am learning how to turn data into useful insights and make decisions based on analytics.
+I am a graduate of the Business Analysis course at **Mate academy**. I specialize in gathering and formalizing requirements, modeling business processes, and designing clear solutions for both business and development teams.
 
 ## Key Skills
-* **Requirements:** Elicitation, User Stories (INVEST), Use Cases, and Change Management.
-* **Technical:** SQL, API (Postman), Git, and SDLC (Agile/Scrum/Kanban) (in the process of studying), Excel, Google Sheets.
-* **Modeling:** Power BI (in the process of learning).
-* **Tools:** Jira, Git, GitHub (in the process of studying).
+* **Requirements Management:** BRD, SRS, User Stories, Use Cases, Acceptance Criteria, prioritization (MoSCoW, RICE).
+* **Modeling and Prototyping:** BPMN 2.0, UML (Use Case, Sequence, Activity), Figma, Draw.io / Miro.
+* **Technical Background:** SQL (JOINs, aggregations, subqueries), REST API (JSON, XML, Postman, Swagger), basic Git.
+* **Task Tracking and Documentation:** Jira, Confluence, Notion, Trello.
+* **Methodologies:** Agile (Scrum, Kanban), Waterfall.
+
+## My Projects and Artifacts
+### Projects: TravelMate
+* "Hotel search and filtering" feature: from entering a date or city to selecting a specific hotel from a list. Feature goal: to simplify the hotel search process, increase user satisfaction, and boost conversion from search to booking. My role: analyzing user and business needs, defining requirements for hotel search functionality, and describing the business logic to ensure the correct implementation of the feature.
+
+### Artifacts:
+* https://docs.google.com/document/d/1sQQBuoTPi2xGXdYOTHYAvcVsREvTz09mM9w0NMdNFd4/edit?usp=sharing - BRD.
+This document describes business needs, project goals, the problems it addresses, and expected results. Ensures a shared understanding of business goals, user needs, and stakeholder expectations, helping the team develop a product that meets business needs. Tools and techniques used: stakeholder analysis (Stakeholder Register, Power/Interest Grid), definition of business goals and product vision, competitor analysis, requirements elicitation and analysis, and documentation of business requirements.
