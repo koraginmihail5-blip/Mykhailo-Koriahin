@@ -17,3 +17,6 @@ I am a graduate of the Business Analysis course at **Mate academy**. I specializ
 ### Artifacts:
 *  [Business Requirements Document (BRD)](https://docs.google.com/document/d/1sQQBuoTPi2xGXdYOTHYAvcVsREvTz09mM9w0NMdNFd4/edit?usp=sharing)
 This document describes business needs, project goals, the problems it addresses, and expected results. Ensures a shared understanding of business goals, user needs, and stakeholder expectations, helping the team develop a product that meets business needs. Tools and techniques used: stakeholder analysis (Stakeholder Register, Power/Interest Grid), definition of business goals and product vision, competitor analysis, requirements elicitation and analysis, and documentation of business requirements.
+
+* [System & API Requirements Specification — Booking Cancellation](https://google.com)
+This document defines functional and non-functional requirements, business rules, input constraints, and REST API response schemas (HTTP `200`, `401`, `403`, `404`, `409` with JSON payloads) for the booking cancellation flow. Ensures a clear contract between business logic and backend development. Tools and techniques used: REST API specification, HTTP status code mapping, business rules & constraints definition, JSON data modeling.
