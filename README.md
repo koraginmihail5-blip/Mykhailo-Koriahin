@@ -20,3 +20,6 @@ This document describes business needs, project goals, the problems it addresses
 
 * [System & API Requirements Specification — Booking Cancellation](https://docs.google.com/document/d/17FPPak5jLIZSlCKFgLJ3Te-0vOPa8vNV439nKoAL748/edit?usp=sharing)
 This document defines functional and non-functional requirements, business rules, input constraints, and REST API response schemas (HTTP `200`, `401`, `403`, `404`, `409` with JSON payloads) for the booking cancellation flow. Ensures a clear contract between business logic and backend development. Tools and techniques used: REST API specification, HTTP status code mapping, business rules & constraints definition, JSON data modeling.
+
+* [User Story Map — Hotel Search & Selection](https://www.figma.com/board/SnjLFf9qVT98LfE82P4NGF/User-Story-Map-Template--Community-?node-id=0-1&t=xp1PZko3KKqAo3yN-1) *(in Ukrainian)*  
+  Visualizes the end-to-end user journey for searching and selecting a hotel, breaking down high-level activities into user steps and prioritizing User Stories into **MVP** and **Iteration 1** releases. Tools and techniques used: User Story Mapping (USM), user journey decomposition, release planning, backlog prioritization (MVP scoping).
