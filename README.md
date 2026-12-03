@@ -15,5 +15,5 @@ I am a graduate of the Business Analysis course at **Mate academy**. I specializ
 * "Hotel search and filtering" feature: from entering a date or city to selecting a specific hotel from a list. Feature goal: to simplify the hotel search process, increase user satisfaction, and boost conversion from search to booking. My role: analyzing user and business needs, defining requirements for hotel search functionality, and describing the business logic to ensure the correct implementation of the feature.
 
 ### Artifacts:
-*  [Business Requirements Document (BRD)] (https://docs.google.com/document/d/1sQQBuoTPi2xGXdYOTHYAvcVsREvTz09mM9w0NMdNFd4/edit?usp=sharing)
+*  [Business Requirements Document (BRD)](https://docs.google.com/document/d/1sQQBuoTPi2xGXdYOTHYAvcVsREvTz09mM9w0NMdNFd4/edit?usp=sharing)
 This document describes business needs, project goals, the problems it addresses, and expected results. Ensures a shared understanding of business goals, user needs, and stakeholder expectations, helping the team develop a product that meets business needs. Tools and techniques used: stakeholder analysis (Stakeholder Register, Power/Interest Grid), definition of business goals and product vision, competitor analysis, requirements elicitation and analysis, and documentation of business requirements.
