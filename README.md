@@ -23,3 +23,6 @@ This document defines functional and non-functional requirements, business rules
 
 * [User Story Map — Hotel Search & Selection](https://www.figma.com/board/SnjLFf9qVT98LfE82P4NGF/User-Story-Map-Template--Community-?node-id=0-1&t=xp1PZko3KKqAo3yN-1) *(in Ukrainian)*  
   Visualizes the end-to-end user journey for searching and selecting a hotel, breaking down high-level activities into user steps and prioritizing User Stories into **MVP** and **Iteration 1** releases. Tools and techniques used: User Story Mapping (USM), user journey decomposition, release planning, backlog prioritization (MVP scoping).
+
+* [Requirements Traceability Matrix (RTM)](https://koraginmihail5-1786722835834.atlassian.net/wiki/x/AQCP)  
+  Maps Traveler and Business Owner stakeholder requirements (`SR-TR`, `SR-BO`) to specific Jira User Stories (`TM-8` – `TM-19`), ensuring full scope coverage, dependency tracking, and alignment between business objectives and development tasks. Tools and techniques used: Requirements Traceability Matrix (RTM), stakeholder requirements mapping, backlog management (Jira).
