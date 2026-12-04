@@ -29,3 +29,6 @@ This document defines functional and non-functional requirements, business rules
 
 * [Stakeholder Communication Plan — Hotel Reviews Feature](https://docs.google.com/document/d/10KCB65Po-uq7KSZs67JTXGHGn6gOrMDC59E4pCCi2gQ/edit?usp=sharing) *(in Ukrainian)*  
   Comprehensive communication matrix for the hotel reviews and moderation feature, covering 9 stakeholder groups (including Business/Product Owners, Dev/QA teams, Moderators, Customer Support, and Marketing). Defines communication channels, frequency, rationale based on documented facts and assumptions (BABOK approach), and key elicitation questions. Tools and techniques used: Stakeholder Analysis, Communication Planning, Fact vs. Assumption Separation, Elicitation Preparation.
+
+* [Interactive UI Prototype (AI-Assisted)](https://ai.studio/apps/d84b3e74-cb21-4d6f-ba83-cc68839bb306) *(Note: requires Google sign-in to view)*  
+  Clickable web prototype designed to validate user flows, layout structure, and key UI interactions before development. Built using AI prototyping tools based on functional and user requirements. Tools and techniques used: AI-assisted rapid prototyping, UI/UX wireframing, user flow validation.
