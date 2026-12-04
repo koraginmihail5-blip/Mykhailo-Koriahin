@@ -26,3 +26,6 @@ This document defines functional and non-functional requirements, business rules
 
 * [Requirements Traceability Matrix (RTM)](https://koraginmihail5-1786722835834.atlassian.net/wiki/x/AQCP)  
   Maps Traveler and Business Owner stakeholder requirements (`SR-TR`, `SR-BO`) to specific Jira User Stories (`TM-8` – `TM-19`), ensuring full scope coverage, dependency tracking, and alignment between business objectives and development tasks. Tools and techniques used: Requirements Traceability Matrix (RTM), stakeholder requirements mapping, backlog management (Jira).
+
+* [Stakeholder Communication Plan — Hotel Reviews Feature](https://docs.google.com/document/d/10KCB65Po-uq7KSZs67JTXGHGn6gOrMDC59E4pCCi2gQ/edit?usp=sharing) *(in Ukrainian)*  
+  Comprehensive communication matrix for the hotel reviews and moderation feature, covering 9 stakeholder groups (including Business/Product Owners, Dev/QA teams, Moderators, Customer Support, and Marketing). Defines communication channels, frequency, rationale based on documented facts and assumptions (BABOK approach), and key elicitation questions. Tools and techniques used: Stakeholder Analysis, Communication Planning, Fact vs. Assumption Separation, Elicitation Preparation.
