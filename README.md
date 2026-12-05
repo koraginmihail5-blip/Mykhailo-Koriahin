@@ -1,7 +1,7 @@
 # Mykhailo Koriahin — Junior Business Analyst
 
 ## Professional Profile
-I am a Junior Business Analyst and a graduate of the Business Analysis course at **Mate academy**. I have practical experience in eliciting, analyzing, and documenting business and system requirements, modeling user flows and business processes, and preparing specifications for development teams. I focus on translating business needs into clear, structured requirements that support effective communication between stakeholders and technical teams.
+I am a Junior Business Analyst and a graduate of the Business Analysis course at **Mate academy**. I have hands-on experience in eliciting, analyzing, and documenting business and system requirements, modeling user flows and business processes, and preparing specifications for development teams. I focus on translating business needs into clear, structured requirements that support effective communication between stakeholders and technical teams.
 
 ## Key Skills
 * **Requirements Analysis & Management:** Requirements Elicitation, BRD, SRS, User Stories, Use Cases, Acceptance Criteria, Requirements Traceability Matrix (RTM), MoSCoW prioritization.
