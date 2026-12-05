@@ -72,8 +72,11 @@ Defines a structured communication approach for the hotel reviews and moderation
 
 Tools and Techniques Used: Stakeholder Analysis, Communication Planning, Stakeholder Engagement, Fact vs. Assumption Analysis, Requirements Elicitation Preparation.
 
-* [Interactive UI Prototype (AI-Assisted)](https://ai.studio/apps/d84b3e74-cb21-4d6f-ba83-cc68839bb306) 
-  Clickable web prototype designed to validate user flows, layout structure, and key UI interactions before development. Built using AI prototyping tools based on functional and user requirements. Tools and techniques used: AI-assisted rapid prototyping, UI/UX wireframing, user flow validation.
+* [Interactive UI Prototype (AI-Assisted)](https://ai.studio/apps/d84b3e74-cb21-4d6f-ba83-cc68839bb306)
+  
+A clickable web prototype created to visualize and validate user flows, interface structure, and key interactions before development. Translates functional and user requirements into an interactive representation of the proposed solution, helping evaluate the user experience and identify potential usability issues.
+
+Tools and Techniques Used: AI-Assisted Prototyping, Requirements Visualization, User Flow Modeling, UI/UX Wireframing, Interactive Prototyping.
 
 * [SQL Data Analysis & Reporting Queries](https://docs.google.com/document/d/1JmjOf198Qvq2z9wlTg3dyfx9DRuFrYg3D5atk7rVOoQ/edit?usp=sharing)  
   A collection of SQL queries written to answer business questions, extract operational metrics, and analyze relational datasets using joins, aggregations, subqueries, and filtering conditions. Tools and techniques used: SQL (PostgreSQL / MySQL), relational data querying (`JOIN`, `GROUP BY`, `HAVING`), data aggregation.
