@@ -4,10 +4,11 @@
 I am a Junior Business Analyst and a graduate of the Business Analysis course at **Mate academy**. I have practical experience in eliciting, analyzing, and documenting business and system requirements, modeling user flows and business processes, and preparing specifications for development teams. I focus on translating business needs into clear, structured requirements that support effective communication between stakeholders and technical teams.
 
 ## Key Skills
-* **Requirements Management:** BRD, SRS, User Stories, Use Cases, Acceptance Criteria, prioritization (MoSCoW, RICE).
-* **Modeling and Prototyping:** BPMN 2.0, UML (Use Case, Sequence, Activity), Figma, Draw.io / Miro.
-* **Technical Background:** SQL (JOINs, aggregations, subqueries), REST API (JSON, XML, Postman, Swagger), basic Git.
-* **Task Tracking and Documentation:** Jira, Confluence, Notion, Trello.
+* **Requirements Analysis & Management:** Requirements Elicitation, BRD, SRS, User Stories, Use Cases, Acceptance Criteria, Requirements Traceability Matrix (RTM), MoSCoW prioritization.
+* **Business Process & System Modeling:** BPMN 2.0, UML (Use Case, Sequence, Activity Diagrams), User Story Mapping, process flow modeling.
+* **Prototyping & Visualization:** Figma, Draw.io, Miro, UI/UX wireframing, user flow visualization.
+* **Technical Skills:** SQL (JOINs, subqueries, aggregations, filtering), REST API, JSON, XML, Postman, Swagger.
+* **Tools & Documentation:** Jira, Confluence, Notion, Trello, Git (basic knowledge).
 * **Methodologies:** Agile (Scrum, Kanban), Waterfall.
 
 ## My Projects and Artifacts
