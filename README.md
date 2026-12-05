@@ -43,6 +43,7 @@ Analyzed the hotel search and selection feature, covering the user journey from 
 
 ### Artifacts:
 *  [Business Requirements Document (BRD)](https://docs.google.com/document/d/1sQQBuoTPi2xGXdYOTHYAvcVsREvTz09mM9w0NMdNFd4/edit?usp=sharing)
+  
 Documents the business context, project objectives, key problems, stakeholder needs, and expected outcomes. Establishes a shared understanding of business goals and stakeholder expectations, providing a foundation for defining and validating project requirements.
 
 Tools and Techniques Used: Stakeholder Analysis, Stakeholder Register, Power/Interest Grid, Business Goals Definition, Product Vision, Competitor Analysis, Requirements Elicitation and Analysis, Business Requirements Documentation.
