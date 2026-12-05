@@ -12,8 +12,34 @@ I am a Junior Business Analyst and a graduate of the Business Analysis course at
 * **Methodologies:** Agile (Scrum, Kanban), Waterfall.
 
 ## My Projects and Artifacts
-### Projects: TravelMate
-* "Hotel search and filtering" feature: from entering a date or city to selecting a specific hotel from a list. Feature goal: to simplify the hotel search process, increase user satisfaction, and boost conversion from search to booking. My role: analyzing user and business needs, defining requirements for hotel search functionality, and describing the business logic to ensure the correct implementation of the feature.
+
+### Project: TravelMate
+
+**Hotel Search & Selection**
+
+Analyzed the hotel search and selection feature, covering the user journey from entering a destination and travel dates to selecting a hotel from the search results.
+
+**Business Goal:** Simplify the hotel search process, improve user experience, and support higher conversion from search to booking.
+
+**My Role:** Analyzed business and user needs, defined functional requirements, modeled user flows, and documented business logic to support feature implementation.
+
+### Artifacts
+
+**Hotel Search & Selection**
+* Business Requirements Document (BRD)
+* User Story Map
+* Requirements Traceability Matrix (RTM)
+* Interactive UI Prototype
+* UML Activity Diagram
+
+**Booking Cancellation**
+* System & API Requirements Specification
+
+**Hotel Reviews & Moderation**
+* Stakeholder Communication Plan
+
+**SQL & Data Analysis**
+* SQL Data Analysis & Reporting Queries
 
 ### Artifacts:
 *  [Business Requirements Document (BRD)](https://docs.google.com/document/d/1sQQBuoTPi2xGXdYOTHYAvcVsREvTz09mM9w0NMdNFd4/edit?usp=sharing)
