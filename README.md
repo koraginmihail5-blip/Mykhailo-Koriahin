@@ -23,7 +23,7 @@ Analyzed the hotel search and selection feature, covering the user journey from 
 
 **My Role:** Analyzed business and user needs, defined functional requirements, modeled user flows, and documented business logic to support feature implementation.
 
-### Artifacts
+### Artifacts Overview
 
 **Hotel Search & Selection**
 * Business Requirements Document (BRD)
@@ -41,7 +41,7 @@ Analyzed the hotel search and selection feature, covering the user journey from 
 **SQL & Data Analysis**
 * SQL Data Analysis & Reporting Queries
 
-### Artifacts:
+### Detailed Artifact Descriptions
 *  [Business Requirements Document (BRD)](https://docs.google.com/document/d/1sQQBuoTPi2xGXdYOTHYAvcVsREvTz09mM9w0NMdNFd4/edit?usp=sharing)
   
 Documents the business context, project objectives, key problems, stakeholder needs, and expected outcomes. Establishes a shared understanding of business goals and stakeholder expectations, providing a foundation for defining and validating project requirements.
