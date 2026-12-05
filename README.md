@@ -6,7 +6,7 @@ I am a Junior Business Analyst and a graduate of the Business Analysis course at
 ## Key Skills
 * **Requirements Analysis & Management:** Requirements Elicitation, BRD, SRS, User Stories, Use Cases, Acceptance Criteria, Requirements Traceability Matrix (RTM), MoSCoW prioritization.
 * **Business Process & System Modeling:** BPMN 2.0, UML (Use Case, Sequence, Activity Diagrams), User Story Mapping, process flow modeling.
-* **Prototyping & Visualization:** Figma, Draw.io, Miro, UI/UX wireframing, user flow visualization.
+* **Prototyping & Visualization:** Figma, Draw.io, UI/UX wireframing, user flow visualization.
 * **Technical Skills:** SQL (JOINs, subqueries, aggregations, filtering), REST API, JSON, XML, Postman, Swagger.
 * **Tools & Documentation:** Jira, Confluence, Notion, Trello, Git (basic knowledge).
 * **Methodologies:** Agile (Scrum, Kanban), Waterfall.
