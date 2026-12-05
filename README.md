@@ -78,8 +78,11 @@ A clickable web prototype created to visualize and validate user flows, interfac
 
 Tools and Techniques Used: AI-Assisted Prototyping, Requirements Visualization, User Flow Modeling, UI/UX Wireframing, Interactive Prototyping.
 
-* [SQL Data Analysis & Reporting Queries](https://docs.google.com/document/d/1JmjOf198Qvq2z9wlTg3dyfx9DRuFrYg3D5atk7rVOoQ/edit?usp=sharing)  
-  A collection of SQL queries written to answer business questions, extract operational metrics, and analyze relational datasets using joins, aggregations, subqueries, and filtering conditions. Tools and techniques used: SQL (PostgreSQL / MySQL), relational data querying (`JOIN`, `GROUP BY`, `HAVING`), data aggregation.
+* [SQL Data Analysis & Reporting Queries](https://docs.google.com/document/d/1JmjOf198Qvq2z9wlTg3dyfx9DRuFrYg3D5atk7rVOoQ/edit?usp=sharing)
+
+A collection of SQL queries designed to retrieve, combine, and analyze data from relational databases to answer business questions and generate operational insights. Demonstrates the use of table joins, aggregate functions, grouping, filtering, and subqueries to extract meaningful information from structured datasets.
+
+Tools and Techniques Used: SQL (PostgreSQL / MySQL), INNER JOIN, LEFT JOIN, GROUP BY, HAVING, aggregate functions (SUM, COUNT, AVG), subqueries, data filtering and sorting.
 
 * [UML Activity Diagram — Hotel Search & Filtering](https://drive.google.com/file/d/1EfyqYiz0epbrFsamCYcqE00e098VQQ2f/view?usp=sharing) *(in Ukrainian)*  
   Models the step-by-step control flow of the hotel search and filtering process, illustrating user actions, system responses, decision gateways, and iterative loops for handling empty search results or filter adjustments. Tools and techniques used: UML 2.0 (Activity Diagram), process flow modeling, decision logic & edge-case mapping (Draw.io).
