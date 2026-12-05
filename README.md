@@ -84,5 +84,8 @@ A collection of SQL queries designed to retrieve, combine, and analyze data from
 
 Tools and Techniques Used: SQL (PostgreSQL / MySQL), INNER JOIN, LEFT JOIN, GROUP BY, HAVING, aggregate functions (SUM, COUNT, AVG), subqueries, data filtering and sorting.
 
-* [UML Activity Diagram — Hotel Search & Filtering](https://drive.google.com/file/d/1EfyqYiz0epbrFsamCYcqE00e098VQQ2f/view?usp=sharing) *(in Ukrainian)*  
-  Models the step-by-step control flow of the hotel search and filtering process, illustrating user actions, system responses, decision gateways, and iterative loops for handling empty search results or filter adjustments. Tools and techniques used: UML 2.0 (Activity Diagram), process flow modeling, decision logic & edge-case mapping (Draw.io).
+* [UML Activity Diagram — Hotel Search & Filtering](https://drive.google.com/file/d/1EfyqYiz0epbrFsamCYcqE00e098VQQ2f/view?usp=sharing) *(in Ukrainian)*
+
+Models the workflow of the hotel search and filtering process, illustrating user actions, system responses, decision points, and alternative flows. Covers scenarios such as handling empty search results and modifying search filters, providing a clear representation of process logic and user-system interactions.
+
+Tools and Techniques Used: UML 2.0 Activity Diagram, Workflow Modeling, Decision Logic Modeling, Alternative Flow Analysis, Edge Case Identification (Draw.io).
