@@ -43,7 +43,9 @@ Analyzed the hotel search and selection feature, covering the user journey from 
 
 ### Artifacts:
 *  [Business Requirements Document (BRD)](https://docs.google.com/document/d/1sQQBuoTPi2xGXdYOTHYAvcVsREvTz09mM9w0NMdNFd4/edit?usp=sharing)
-This document describes business needs, project goals, the problems it addresses, and expected results. Ensures a shared understanding of business goals, user needs, and stakeholder expectations, helping the team develop a product that meets business needs. Tools and techniques used: stakeholder analysis (Stakeholder Register, Power/Interest Grid), definition of business goals and product vision, competitor analysis, requirements elicitation and analysis, and documentation of business requirements.
+Documents the business context, project objectives, key problems, stakeholder needs, and expected outcomes. Establishes a shared understanding of business goals and stakeholder expectations, providing a foundation for defining and validating project requirements.
+
+Tools and Techniques Used: Stakeholder Analysis, Stakeholder Register, Power/Interest Grid, Business Goals Definition, Product Vision, Competitor Analysis, Requirements Elicitation and Analysis, Business Requirements Documentation.
 
 * [System & API Requirements Specification — Booking Cancellation](https://docs.google.com/document/d/17FPPak5jLIZSlCKFgLJ3Te-0vOPa8vNV439nKoAL748/edit?usp=sharing)
 This document defines functional and non-functional requirements, business rules, input constraints, and REST API response schemas (HTTP `200`, `401`, `403`, `404`, `409` with JSON payloads) for the booking cancellation flow. Ensures a clear contract between business logic and backend development. Tools and techniques used: REST API specification, HTTP status code mapping, business rules & constraints definition, JSON data modeling.
