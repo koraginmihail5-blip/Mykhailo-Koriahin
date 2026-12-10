@@ -50,9 +50,9 @@ Tools and Techniques Used: Stakeholder Analysis, Stakeholder Register, Power/Int
 
 * [System & API Requirements Specification — Booking Cancellation](https://docs.google.com/document/d/1s8FfkaSqSp6bquWNxxjbHRlVaVe5jOdtgkdUT7sbufw/edit?usp=sharing)
   
-Defines functional and non-functional requirements, business rules, input validation constraints, and REST API response schemas for the booking cancellation process. Specifies expected system behavior and API responses for different scenarios, including successful requests and error conditions (HTTP 200, 401, 403, 404, 409), ensuring a clear and consistent interface between business logic and backend implementation.
+Defines functional and non-functional requirements, business rules, input validation constraints, and REST API request/response specifications for the booking cancellation process. Specifies expected system behavior and API responses for different scenarios, including successful requests and error conditions (HTTP 200, 400, 401, 403, 404, 409), providing a structured reference for backend implementation.
 
-Tools and Techniques Used: Functional and Non-Functional Requirements Specification, REST API Documentation, HTTP Status Code Mapping, Business Rules Definition, Input Validation, JSON Data Modeling.
+Tools and Techniques Used: Functional and Non-Functional Requirements Specification, REST API Documentation, HTTP Status Code Mapping, Business Rules Definition, Input Validation, JSON Data Modeling, Acceptance Criteria Definition.
 
 * [User Story Map — Hotel Search & Selection](https://www.figma.com/board/SnjLFf9qVT98LfE82P4NGF/User-Story-Map-Template--Community-?node-id=0-1&t=xp1PZko3KKqAo3yN-1) *(in Ukrainian)*
    
