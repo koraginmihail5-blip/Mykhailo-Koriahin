@@ -56,7 +56,7 @@ Tools and Techniques Used: Functional and Non-Functional Requirements Specificat
 
 * [User Story Map — Hotel Search & Selection](https://www.figma.com/board/SnjLFf9qVT98LfE82P4NGF/User-Story-Map-Template--Community-?node-id=0-1&t=xp1PZko3KKqAo3yN-1) *(in Ukrainian)*
    
-Visualizes the end-to-end user journey for searching and selecting a hotel, decomposing high-level user activities into specific tasks and User Stories. Organizes the backlog by user journey and prioritizes functionality into MVP and Iteration 1 releases, supporting scope definition and incremental feature delivery.
+Visualizes the end-to-end user journey for searching and selecting a hotel, decomposing high-level user activities into user journey steps and User Stories. Organizes the backlog by user journey and prioritizes functionality into MVP and a subsequent iteration, supporting scope definition and incremental feature delivery.
 
 Tools and Techniques Used: User Story Mapping, User Journey Decomposition, Backlog Structuring, Release Planning, MVP Scoping, Prioritization.
 
