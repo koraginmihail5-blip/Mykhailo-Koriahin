@@ -62,7 +62,7 @@ Tools and Techniques Used: User Story Mapping, User Journey Decomposition, Backl
 
 * [Requirements Traceability Matrix (RTM)](https://koraginmihail5-1786722835834.atlassian.net/wiki/x/AQCP)
    
-Maps Traveler and Business Owner stakeholder requirements (SR-TR, SR-BO) to corresponding Jira User Stories (TM-8–TM-19). Establishes traceability between stakeholder needs and development tasks, helping monitor requirements coverage, identify gaps, and maintain alignment between business objectives and the product backlog.
+Maps Traveler and Business Owner stakeholder requirements (SR-TR, SR-BO) to corresponding in-scope Jira User Stories. Establishes traceability between stakeholder needs and development tasks, helping monitor requirements coverage, identify gaps, and maintain alignment between business objectives and the product backlog.
 
 Tools and Techniques Used: Requirements Traceability Matrix (RTM), Stakeholder Requirements Mapping, Requirements Traceability, Jira Backlog Management.
 
