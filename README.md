@@ -68,9 +68,9 @@ Tools and Techniques Used: Requirements Traceability Matrix (RTM), Stakeholder R
 
 * [Stakeholder Communication Plan — Hotel Reviews Feature](https://docs.google.com/document/d/10KCB65Po-uq7KSZs67JTXGHGn6gOrMDC59E4pCCi2gQ/edit?usp=sharing) *(in Ukrainian)*
    
-Defines a structured communication approach for the hotel reviews and moderation feature, covering 9 stakeholder groups, including Business/Product Owners, Development and QA teams, Moderators, Customer Support, and Marketing. Specifies communication channels, frequency, objectives, and rationale based on documented facts and assumptions. Also includes key elicitation questions to support stakeholder engagement and requirements gathering.
+Defines a structured stakeholder communication plan for the hotel reviews and moderation feature, covering 9 stakeholder groups, including Business and Product Owners, Hotel Partners, Customers, Development and QA teams, Review Moderators, Customer Support, and Marketing. Specifies communication channels, frequency, key information to be communicated, and rationale based on documented facts and assumptions. Also includes key questions to clarify stakeholder needs, validate assumptions, and support requirements elicitation.
 
-Tools and Techniques Used: Stakeholder Analysis, Communication Planning, Stakeholder Engagement, Fact vs. Assumption Analysis, Requirements Elicitation Preparation.
+**Tools and Techniques Used:** Stakeholder Analysis, Communication Planning, Stakeholder Engagement, Fact vs. Assumption Analysis, Requirements Elicitation Preparation.
 
 * [Interactive UI Prototype (AI-Assisted)](https://ai.studio/apps/d84b3e74-cb21-4d6f-ba83-cc68839bb306)
   
