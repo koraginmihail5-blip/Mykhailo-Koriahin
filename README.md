@@ -74,9 +74,9 @@ Defines a structured stakeholder communication plan for the hotel reviews and mo
 
 * [Interactive UI Prototype (AI-Assisted)](https://ai.studio/apps/d84b3e74-cb21-4d6f-ba83-cc68839bb306)
   
-A clickable web prototype created to visualize and validate user flows, interface structure, and key interactions before development. Translates functional and user requirements into an interactive representation of the proposed solution, helping evaluate the user experience and identify potential usability issues.
+An interactive web prototype of the TravelMate platform, created to demonstrate the overall user experience, interface structure, and key user interactions. Includes clickable screens and functional user flows covering hotel search, filtering, sorting, hotel details, room selection, and booking scenarios. Provides a visual representation of the proposed product experience, helping explore navigation, interface behavior, and interactions before development.
 
-Tools and Techniques Used: AI-Assisted Prototyping, Requirements Visualization, User Flow Modeling, UI/UX Wireframing, Interactive Prototyping.
+**Tools and Techniques Used:** AI-Assisted Prototyping, Interactive UI Prototyping, User Flow Visualization, UI/UX Design, Interaction Design.
 
 * [SQL Data Analysis & Reporting Queries](https://docs.google.com/document/d/1JmjOf198Qvq2z9wlTg3dyfx9DRuFrYg3D5atk7rVOoQ/edit?usp=sharing)
 
