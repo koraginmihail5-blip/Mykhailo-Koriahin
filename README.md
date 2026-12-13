@@ -80,9 +80,9 @@ An interactive web prototype of the TravelMate platform, created to demonstrate 
 
 * [SQL Data Analysis & Reporting Queries](https://docs.google.com/document/d/1JmjOf198Qvq2z9wlTg3dyfx9DRuFrYg3D5atk7rVOoQ/edit?usp=sharing)
 
-A collection of SQL queries designed to retrieve, combine, and analyze data from relational databases to answer business questions and generate operational insights. Demonstrates the use of table joins, aggregate functions, grouping, filtering, and subqueries to extract meaningful information from structured datasets.
+A collection of practical SQL queries designed to retrieve, combine, and analyze data from relational databases to answer business questions and extract meaningful insights. Demonstrates the use of table joins, aggregate functions, grouping, filtering, sorting, date and string functions, and NULL handling to work with structured datasets.
 
-Tools and Techniques Used: SQL (PostgreSQL / MySQL), INNER JOIN, LEFT JOIN, GROUP BY, HAVING, aggregate functions (SUM, COUNT, AVG), subqueries, data filtering and sorting.
+**Tools and Techniques Used:** SQL, INNER JOIN, LEFT JOIN, GROUP BY, HAVING, aggregate functions (SUM, COUNT, AVG), data filtering and sorting, logical and comparison operators, date functions (EXTRACT), string functions (CONCAT), NULL handling.
 
 * [UML Activity Diagram — Hotel Search & Filtering](https://drive.google.com/file/d/1EfyqYiz0epbrFsamCYcqE00e098VQQ2f/view?usp=sharing) *(in Ukrainian)*
 
