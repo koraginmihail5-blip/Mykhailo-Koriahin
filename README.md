@@ -66,7 +66,7 @@ Maps Traveler and Business Owner stakeholder requirements (SR-TR, SR-BO) to corr
 
 Tools and Techniques Used: Requirements Traceability Matrix (RTM), Stakeholder Requirements Mapping, Requirements Traceability, Jira Backlog Management.
 
-* [Stakeholder Communication Plan — Hotel Reviews Feature](https://docs.google.com/document/d/10KCB65Po-uq7KSZs67JTXGHGn6gOrMDC59E4pCCi2gQ/edit?usp=sharing) *(in Ukrainian)*
+* [Draft a Communication Plan](https://docs.google.com/document/d/10KCB65Po-uq7KSZs67JTXGHGn6gOrMDC59E4pCCi2gQ/edit?usp=sharing) *(in Ukrainian)*
    
 Defines a structured stakeholder communication plan for the hotel reviews and moderation feature, covering 9 stakeholder groups, including Business and Product Owners, Hotel Partners, Customers, Development and QA teams, Review Moderators, Customer Support, and Marketing. Specifies communication channels, frequency, key information to be communicated, and rationale based on documented facts and assumptions. Also includes key questions to clarify stakeholder needs, validate assumptions, and support requirements elicitation.
 
