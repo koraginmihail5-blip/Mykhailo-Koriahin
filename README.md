@@ -54,7 +54,7 @@ Defines functional and non-functional requirements, business rules, input valida
 
 Tools and Techniques Used: Functional and Non-Functional Requirements Specification, REST API Documentation, HTTP Status Code Mapping, Business Rules Definition, Input Validation, JSON Data Modeling, Acceptance Criteria Definition.
 
-* [User Story Map — Hotel Search & Selection](https://www.figma.com/board/SnjLFf9qVT98LfE82P4NGF/User-Story-Map-Template--Community-?node-id=0-1&t=xp1PZko3KKqAo3yN-1) *(in Ukrainian)*
+* [User Story Map — Hotel Search & Selection](https://www.figma.com/board/SnjLFf9qVT98LfE82P4NGF/User-Story-Map-Template--Community-?node-id=0-1&t=xp1PZko3KKqAo3yN-1)
    
 Visualizes the end-to-end user journey for searching and selecting a hotel, decomposing high-level user activities into user journey steps and User Stories. Organizes the backlog by user journey and prioritizes functionality into MVP and a subsequent iteration, supporting scope definition and incremental feature delivery.
 
