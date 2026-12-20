@@ -84,7 +84,7 @@ A collection of practical SQL queries designed to retrieve, combine, and analyze
 
 **Tools and Techniques Used:** SQL, INNER JOIN, LEFT JOIN, GROUP BY, HAVING, aggregate functions (SUM, COUNT, AVG), data filtering and sorting, logical and comparison operators, date functions (EXTRACT), string functions (CONCAT), NULL handling.
 
-* [UML Activity Diagram — Hotel Search & Filtering](https://drive.google.com/file/d/1EfyqYiz0epbrFsamCYcqE00e098VQQ2f/view?usp=sharing) *(in Ukrainian)*
+* [UML Activity Diagram — Hotel Search & Filtering](https://drive.google.com/file/d/1EfyqYiz0epbrFsamCYcqE00e098VQQ2f/view?usp=sharing)
 
 Models the end-to-end workflow of the hotel search and filtering process, illustrating user actions, system responses, decision points, and alternative flows. Covers scenarios such as handling empty search results, modifying search parameters, and adjusting filters, providing a clear representation of process logic and user-system interactions.
 
