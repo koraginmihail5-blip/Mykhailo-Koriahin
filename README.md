@@ -48,6 +48,16 @@ Documents the business context, project objectives, key problems, stakeholder ne
 
 Tools and Techniques Used: Stakeholder Analysis, Stakeholder Register, Power/Interest Grid, Business Goals Definition, Product Vision, Competitor Analysis, Requirements Elicitation and Analysis, Business Requirements Documentation.
 
+* [Use Cases, User Stories & Acceptance Criteria — TravelMate](https://koraginmihail5-1786722835834.atlassian.net/wiki/x/AYAy)
+
+A collection of Use Cases (UC-01–UC-04) and related User Stories with Acceptance Criteria for the TravelMate hotel search feature. The artifacts describe user interactions, system behavior, and functional expectations, providing a clear basis for requirements analysis and development.
+
+* [Requirements Traceability Matrix (RTM)](https://koraginmihail5-1786722835834.atlassian.net/wiki/x/AQCP)
+   
+Maps Traveler and Business Owner stakeholder requirements (SR-TR, SR-BO) to corresponding in-scope Jira User Stories. Establishes traceability between stakeholder needs and development tasks, helping monitor requirements coverage, identify gaps, and maintain alignment between business objectives and the product backlog.
+
+Tools and Techniques Used: Requirements Traceability Matrix (RTM), Stakeholder Requirements Mapping, Requirements Traceability, Jira Backlog Management.
+
 * [System & API Requirements Specification — Booking Cancellation](https://docs.google.com/document/d/1s8FfkaSqSp6bquWNxxjbHRlVaVe5jOdtgkdUT7sbufw/edit?usp=sharing)
   
 Defines functional and non-functional requirements, business rules, input validation constraints, and REST API request/response specifications for the booking cancellation process. Specifies expected system behavior and API responses for different scenarios, including successful requests and error conditions (HTTP 200, 400, 401, 403, 404, 409), providing a structured reference for backend implementation.
@@ -59,12 +69,6 @@ Tools and Techniques Used: Functional and Non-Functional Requirements Specificat
 Visualizes the end-to-end user journey for searching and selecting a hotel, decomposing high-level user activities into user journey steps and User Stories. Organizes the backlog by user journey and prioritizes functionality into MVP and a subsequent iteration, supporting scope definition and incremental feature delivery.
 
 Tools and Techniques Used: User Story Mapping, User Journey Decomposition, Backlog Structuring, Release Planning, MVP Scoping, Prioritization.
-
-* [Requirements Traceability Matrix (RTM)](https://koraginmihail5-1786722835834.atlassian.net/wiki/x/AQCP)
-   
-Maps Traveler and Business Owner stakeholder requirements (SR-TR, SR-BO) to corresponding in-scope Jira User Stories. Establishes traceability between stakeholder needs and development tasks, helping monitor requirements coverage, identify gaps, and maintain alignment between business objectives and the product backlog.
-
-Tools and Techniques Used: Requirements Traceability Matrix (RTM), Stakeholder Requirements Mapping, Requirements Traceability, Jira Backlog Management.
 
 * [Draft a Communication Plan](https://docs.google.com/document/d/10KCB65Po-uq7KSZs67JTXGHGn6gOrMDC59E4pCCi2gQ/edit?usp=sharing)
    
