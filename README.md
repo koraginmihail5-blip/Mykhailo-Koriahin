@@ -93,3 +93,7 @@ A collection of practical SQL queries designed to retrieve, combine, and analyze
 Models the end-to-end workflow of the hotel search and filtering process, illustrating user actions, system responses, decision points, and alternative flows. Covers scenarios such as handling empty search results, modifying search parameters, and adjusting filters, providing a clear representation of process logic and user-system interactions.
 
 **Tools and Techniques Used:** UML 2.0 Activity Diagram, Workflow Modeling, Decision Logic Modeling, Alternative Flow Analysis, No-results Scenario Modeling (Draw.io).
+
+* [BPMN 2.0 — Hotel Publication Process](https://docs.google.com/document/d/1D1xmiHLVMbF-zvhNeVBmIBtcdbD0NGciqjRnBOgP9J0/edit?usp=sharing)
+
+A BPMN 2.0 diagram illustrating the hotel publication process, including hotel data submission by a hotel manager, moderation, validation, and publication. The diagram shows the responsibilities of participants, process flow, and the handling of corrections when submitted information does not meet the requirements.
