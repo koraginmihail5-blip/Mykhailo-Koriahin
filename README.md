@@ -7,10 +7,10 @@ I am a Junior Business Analyst and a graduate of the Business Analysis course at
 * **Requirements Analysis & Management:** Requirements Elicitation, BRD, SRS, User Stories, Use Cases, Acceptance Criteria, Requirements Traceability Matrix (RTM), MoSCoW prioritization.
 * **Business Process & System Modeling:** BPMN 2.0, UML (Use Case, Sequence, Activity Diagrams), User Story Mapping, process flow modeling.
 * **Prototyping & Visualization:** Figma, Draw.io, UI/UX wireframing, user flow visualization.
-* **Technical Skills:** SQL (JOINs, subqueries, aggregations, filtering), REST API, JSON, XML, Postman, Swagger.
+* **Technical Skills:** SQL (JOINs, aggregations, filtering), REST API, JSON, XML, Postman, Swagger.
 * **Tools & Documentation:** Jira, Confluence, Notion, Trello, Git (basic knowledge).
 * **Methodologies:** Agile (Scrum, Kanban), Waterfall.
-* **AI Tools** (ChatGPT, Gemini, Claude, Cursor, etc.) — Effective use of AI tools to support requirements analysis, documentation, research, and prototyping.
+* **AI Tools** (ChatGPT, Gemini, Claude, Cursor) — Effective use of AI tools to support requirements analysis, documentation, research, and prototyping.
 
 ## Soft Skills
 
@@ -34,7 +34,7 @@ I am a Junior Business Analyst and a graduate of the Business Analysis course at
 
 Analyzed the hotel search and selection feature, covering the user journey from entering a destination and travel dates to selecting a hotel from the search results.
 
-**Business Goal:** Simplify the hotel search process, improve user experience, and support higher conversion from search to booking.
+**Business Goal:** Simplify the hotel search process, improve user experience, and help users progress from search to hotel selection.
 
 **My Role:** Analyzed business and user needs, defined functional requirements, modeled user flows, and documented business logic to support feature implementation.
 
@@ -111,4 +111,6 @@ Models the end-to-end workflow of the hotel search and filtering process, illust
 
 * [BPMN 2.0 — Hotel Publication Process](https://docs.google.com/document/d/1D1xmiHLVMbF-zvhNeVBmIBtcdbD0NGciqjRnBOgP9J0/edit?usp=sharing)
 
-A BPMN 2.0 diagram illustrating the hotel publication process, including hotel data submission by a hotel manager, moderation, validation, and publication. The diagram shows the responsibilities of participants, process flow, and the handling of corrections when submitted information does not meet the requirements.
+A BPMN 2.0 diagram illustrating the hotel publication process, including hotel data submission by a hotel manager, moderation, validation, and publication. The diagram shows the responsibilities of participants, process flow, and the handling of corrections when submitted information does not meet the requirements. 
+
+**Tools and Techniques Used:** BPMN 2.0, Business Process Modeling, Process Flow Analysis, Swimlanes.
