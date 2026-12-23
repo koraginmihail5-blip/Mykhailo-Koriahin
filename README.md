@@ -10,6 +10,7 @@ I am a Junior Business Analyst and a graduate of the Business Analysis course at
 * **Technical Skills:** SQL (JOINs, subqueries, aggregations, filtering), REST API, JSON, XML, Postman, Swagger.
 * **Tools & Documentation:** Jira, Confluence, Notion, Trello, Git (basic knowledge).
 * **Methodologies:** Agile (Scrum, Kanban), Waterfall.
+* **AI Tools** (ChatGPT, Gemini, Claude, Cursor, etc.) — Effective use of AI tools to support requirements analysis, documentation, research, and prototyping.
 
 ## Soft Skills
 
