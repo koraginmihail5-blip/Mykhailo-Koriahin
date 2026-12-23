@@ -11,6 +11,15 @@ I am a Junior Business Analyst and a graduate of the Business Analysis course at
 * **Tools & Documentation:** Jira, Confluence, Notion, Trello, Git (basic knowledge).
 * **Methodologies:** Agile (Scrum, Kanban), Waterfall.
 
+## Soft Skills
+
+* Analytical Thinking
+* Problem-Solving
+* Continuous Learning
+* Communication
+* Teamwork
+* Adaptability
+
 ## My Projects and Artifacts
 
 ### Project: TravelMate
