@@ -20,6 +20,11 @@ I am a Junior Business Analyst and a graduate of the Business Analysis course at
 * Teamwork
 * Adaptability
 
+## Languages
+
+* Ukrainian — Fluent
+* English — A2 (Elementary)
+
 ## My Projects and Artifacts
 
 ### Project: TravelMate
