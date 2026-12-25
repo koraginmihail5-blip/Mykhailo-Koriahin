@@ -63,9 +63,13 @@ Documents the business context, project objectives, key problems, stakeholder ne
 
 Tools and Techniques Used: Stakeholder Analysis, Stakeholder Register, Power/Interest Grid, Business Goals Definition, Product Vision, Competitor Analysis, Requirements Elicitation and Analysis, Business Requirements Documentation.
 
-* [Use Cases, User Stories & Acceptance Criteria — TravelMate](https://koraginmihail5-1786722835834.atlassian.net/wiki/x/AYAy)
+* [User Stories & Acceptance Criteria — TravelMate](https://koraginmihail5-1786722835834.atlassian.net/wiki/x/AYBVAg)
 
-A collection of Use Cases (UC-01–UC-04) and related User Stories with Acceptance Criteria for the TravelMate hotel search feature. The artifacts describe user interactions, system behavior, and functional expectations, providing a clear basis for requirements analysis and development.
+A collection of 11 User Stories (US-01–US-11) and their Acceptance Criteria for the TravelMate hotel search feature. The User Stories describe user needs and expected value, while the Acceptance Criteria define the expected system behavior and conditions for each story to be considered complete. The artifacts cover hotel search, filtering, sorting, viewing hotel information, and search analytics.
+
+* [Use Cases — TravelMate](https://koraginmihail5-1786722835834.atlassian.net/wiki/x/AYAy)
+
+A collection of four Use Cases (UC-01–UC-04) for the TravelMate hotel search feature. The Use Cases describe how users interact with the system to achieve specific goals, including hotel search, filtering and sorting results, viewing hotel information, and accessing search analytics. Each Use Case defines the relevant actors, preconditions, main flow, alternative flows, and expected system behavior.
 
 * [Requirements Traceability Matrix (RTM)](https://koraginmihail5-1786722835834.atlassian.net/wiki/x/AQCP)
    
