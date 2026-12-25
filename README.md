@@ -85,7 +85,7 @@ Visualizes the end-to-end user journey for searching and selecting a hotel, deco
 
 Tools and Techniques Used: User Story Mapping, User Journey Decomposition, Backlog Structuring, Release Planning, MVP Scoping, Prioritization.
 
-* [Draft a Communication Plan](https://docs.google.com/document/d/10KCB65Po-uq7KSZs67JTXGHGn6gOrMDC59E4pCCi2gQ/edit?usp=sharing)
+* [Stakeholder Communication Plan — Hotel Reviews Feature](https://docs.google.com/document/d/10KCB65Po-uq7KSZs67JTXGHGn6gOrMDC59E4pCCi2gQ/edit?usp=sharing)
    
 Defines a structured stakeholder communication plan for the hotel reviews and moderation feature, covering 9 stakeholder groups, including Business and Product Owners, Hotel Partners, Customers, Development and QA teams, Review Moderators, Customer Support, and Marketing. Specifies communication channels, frequency, key information to be communicated, and rationale based on documented facts and assumptions. Also includes key questions to clarify stakeholder needs, validate assumptions, and support requirements elicitation.
 
